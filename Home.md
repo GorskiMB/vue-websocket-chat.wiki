@@ -6,3 +6,12 @@ Tanken är en simpel men rik chatt applikation i Vue.js med en WebSocket server 
 * Media support (Dela med bilder och länkar, kanske även några embeds).
 * WebSocket kommunikationsteknik för realtid kommunikation mellan klienter och server.
 * SQLite databas för chatt historik.
+
+## Schema
+| Vecka | Uppgift                                                         | Status |
+|-------|-----------------------------------------------------------------|--------|
+| 45    | Börja på WebSocket servern                                      | ✓      |
+|       | Hantera enkel kommunikation (Koppling, meddelanden, avkoppling) | ✓      |
+|       | JSON validering                                                 | ✓      |
+| 46    | Enkel Vue chatt klient                                          |        |
+|       | Få klienten och servern att kommunicera                         |        |
